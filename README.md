@@ -16,25 +16,6 @@ Switzerland and the wider DACH region.
 <tr>
 <td width="24%" valign="top">
 
-**Not quite my 9-to-5**
-
-</td>
-<td valign="top">
-
-What interests me most is reliability, security, performance and complex data
-platforms, although I ended up doing more engineering than anything else.
-
-**Fun fact:** the subjects I know best are not the ones I spend my working day on.
-
-Simple ideas rarely keep me awake at night; hard ones do. If you ever come across a
-very advanced and complex idea that would serve the community, you know the official
-route: it is described under "Ideas and feature requests" below.
-
-</td>
-</tr>
-<tr>
-<td width="24%" valign="top">
-
 **If something here helped you**
 
 </td>
@@ -161,7 +142,26 @@ however, does not get a vote.
 <tr>
 <td width="24%" valign="top">
 
-**One more fun fact**
+**Not quite my 9-to-5**
+
+</td>
+<td valign="top">
+
+What interests me most is reliability, security, performance and complex data
+platforms, although I ended up doing more engineering than anything else.
+
+**Fun fact:** the subjects I know best are not the ones I spend my working day on.
+
+Simple ideas rarely keep me awake at night; hard ones do. If you ever come across a
+very advanced and complex idea that would serve the community, you know the official
+route: it is described under "Ideas and feature requests" above.
+
+</td>
+</tr>
+<tr>
+<td width="24%" valign="top">
+
+**One last fun fact**
 
 </td>
 <td valign="top">

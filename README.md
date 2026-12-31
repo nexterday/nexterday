@@ -1,0 +1,50 @@
+# Hi, I'm Nexterday
+
+I build open source software, mostly for Moodle, as my full-time job at ETH Zurich.
+My username is all you need to know about me; the work matters more than the name
+behind it.
+
+Some of my work is part of that job. The side projects here are made on my own
+initiative and are not directly sponsored by ETH Zurich. They come from the same
+place: everyday problems we run into at work, and needs shared by communities in
+Switzerland and the wider DACH region.
+
+## If something here helped you
+
+There is no need to credit me personally. The credit I would like to pass on goes to
+ETH Zurich. Much of the thinking behind my work started there: in conversations with
+colleagues, lecturers and students, in the hard questions they ask, and in a culture
+that expects you to understand a problem properly before you solve it. I write the
+code, but I rarely come up with the good ideas alone.
+
+ETH Zurich also supports open source and encourages its people to share what they
+learn. I am proud and grateful to work there. If a project solved a real problem at
+your institution, a kind word about ETH Zurich is the best thanks.
+
+The mistakes are my own. Some repositories are forks, and credit for those belongs to
+their original authors.
+
+## Ideas and feature requests
+
+For work connected to my job, I can't accept feature requests or ideas sent to me
+directly. They are discussed and prioritised with the responsible service owners,
+so please use the formal route:
+
+- [Educational IT Services, ETH Zurich](https://github.com/ethz-let) for the
+  projects published there
+- [Moodle an Hochschulen](https://moodle-an-hochschulen.de), the association of
+  universities using Moodle, of which ETH Zurich is a member
+
+Side projects follow my own time and needs, so I don't take requests for them
+either. Where a repository offers a feature request form, you are free to use it to
+write an idea down, but it does not replace the formal route and is not a promise
+that the idea will be built.
+
+Bug reports and corrections are welcome as issues in the repository concerned.
+
+## Responsibility
+
+This is a personal account. Nothing here is an official product or statement of
+ETH Zurich, and ETH Zurich accepts no responsibility or liability for it. The
+software is provided as is, without warranty, under the licence in each repository.
+Please test it on your own site before you rely on it.

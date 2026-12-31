@@ -155,29 +155,7 @@ however, does not get a vote.
 </td>
 <td valign="top">
 
-What interests me most is reliability, security, performance and complex data
-platforms, although I ended up doing more engineering than anything else.
-
 **Fun fact:** the subjects I know best are not the ones I spend my working day on.
-
-Simple ideas rarely keep me awake at night; hard ones do. If you ever come across a
-very advanced and complex idea that would serve the community, you know the official
-route: it is described under "Ideas and feature requests" above.
-
-</td>
-</tr>
-<tr>
-<td width="24%" valign="top">
-
-**One last fun fact**
-
-</td>
-<td valign="top">
-
-Did you know that many of my repositories are private or long buried? Some of them
-are quite interesting, but I don't have the capacity to publish them all. So you may
-wake up one day and find something new here. Yes, it is from me: a side project that
-finally got the time it needed.
 
 </td>
 </tr>

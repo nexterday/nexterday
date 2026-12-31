@@ -91,6 +91,12 @@ You fixed a typo? Added an icon? Changed a colour from blue to slightly bluer, a
 believe you deserve a credit? Thank you, sincerely. The typo is gone, and it will be
 remembered by the commit history, which never forgets anyone.
 
+And pretty please: no pasted AI output, no false positives, no nonsense. A scanner that
+flags one block of code hasn't found a problem; it has found a block of code. Before you
+report something, look at the bigger picture: what calls it, what has already been
+checked before it, and whether it can really happen. If you understood the whole context
+and can show me the problem, you have my full attention.
+
 Credits are for work that shaped a project: a substantial piece of code, a design it is
 built on, a serious security finding. If that is you and your name is missing, I want to
 fix it. Contact me through the official channels, or open an issue in the repository

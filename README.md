@@ -81,6 +81,16 @@ to your systems, may need explicit permission from **ETH Zurich** first, in line
 code of conduct and internal rules. Please don't take it personally if I have to ask
 first, or say no.
 
+</td>
+</tr>
+<tr>
+<td width="24%" valign="top">
+
+**No money, no gifts**
+
+</td>
+<td valign="top">
+
 **I do not accept money, gifts or any other personal benefit, neither for my help nor
 for the projects here. A thank you is more than enough.**
 

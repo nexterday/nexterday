@@ -78,13 +78,6 @@ This is a personal account. Nothing here is an official product or statement of
 software is provided as is, without warranty, under the licence in each repository.
 Please test it on your own site before you rely on it.
 
-## One more fun fact
-
-Did you know that many of my repositories are private or long buried? Some of them
-are quite interesting, but I don't have the capacity to publish them all. So you may
-wake up one day and find something new here. Yes, it is from me. It was simply never
-planned, announced or officially sponsored, for varying (yet valid) reasons.
-
 ## Credits
 
 You fixed a typo? Added an icon? Changed a colour from blue to slightly bluer, and now
@@ -103,3 +96,10 @@ fix it. Contact me through the official channels, or open an issue in the reposi
 concerned, and tell me where the credit belongs and for what. I will look into it, and
 if it is deserved, I will gladly add it. The decision is mine, and the colour blue does
 not get a vote.
+
+## One more fun fact
+
+Did you know that many of my repositories are private or long buried? Some of them
+are quite interesting, but I don't have the capacity to publish them all. So you may
+wake up one day and find something new here. Yes, it is from me. It was simply never
+planned, announced or officially sponsored, for varying (yet valid) reasons.

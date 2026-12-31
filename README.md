@@ -9,6 +9,15 @@ initiative and are not directly sponsored by **ETH Zurich**. They come from the 
 place: everyday problems we run into at work, and needs shared by communities in
 Switzerland and the wider DACH region.
 
+## What interests me
+
+What interests me most is reliability, security, performance and complex data
+platforms, although I ended up doing more engineering than anything else.
+
+Simple ideas rarely keep me awake at night; hard ones do. If you ever come across a
+very advanced and complex idea that would serve the community, you know the official
+route: it is described under "Ideas and feature requests" below.
+
 ## If something here helped you
 
 There is no need to credit me personally. The credit I would like to pass on goes to

@@ -22,10 +22,8 @@ Switzerland and the wider DACH region.
 <td valign="top">
 
 There is no need to credit me personally. The credit I would like to pass on goes to
-**ETH Zurich**. Much of the thinking behind my work started there: in conversations with
-colleagues, lecturers and students, in the hard questions they ask, and in a culture
-that expects you to understand a problem properly before you solve it. I write the
-code, but I rarely come up with the good ideas alone.
+**ETH Zurich**. Much of the thinking behind my work started there. I write the code, but
+I rarely come up with the good ideas alone.
 
 **ETH Zurich** also supports open source and encourages its people to share what they
 learn. I am proud and grateful to work there. If a project solved a real problem at

@@ -55,8 +55,8 @@ to your systems, may need explicit permission from **ETH Zurich** first, in line
 code of conduct and internal rules. Please don't take it personally if I have to ask
 first, or say no.
 
-I do not accept money, gifts or any other personal benefit, neither for my help nor
-for the projects here. A thank you is more than enough.
+**I do not accept money, gifts or any other personal benefit, neither for my help nor
+for the projects here. A thank you is more than enough.**
 
 ## Responsibility
 

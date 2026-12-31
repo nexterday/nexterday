@@ -8,9 +8,9 @@ Moodle, as my full-time job at **ETH Zurich**: secure digital exams, event strea
 system integration, and platforms that have to hold up under full load.
 
 Some of my work is part of that job. The side projects here are made on my own
-initiative and are not directly sponsored by **ETH Zurich**. They come from the same
-place: everyday problems we run into at work, and needs shared by communities in
-Switzerland and the wider DACH region.
+initiative, without any commercial interest, and are not directly sponsored by
+**ETH Zurich**. They come from the same place: everyday problems we run into at work,
+and needs shared by communities in Switzerland and the wider DACH region.
 
 ## What interests me
 

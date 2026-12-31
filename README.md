@@ -97,7 +97,7 @@ report something, look at the bigger picture: what calls it, what has already be
 checked before it, and whether it can really happen. If you understood the whole context
 and can show me the problem, you have my full attention.
 
-Credits are for work that shaped a project: a substantial piece of code, a design it is
+**Credits are for work that shaped a project**: a substantial piece of code, a design it is
 built on, a serious security finding. If that is you and your name is missing, I want to
 fix it. Contact me through the official channels, or open an issue in the repository
 concerned, and tell me where the credit belongs and for what. I will look into it, and

@@ -84,3 +84,16 @@ Did you know that many of my repositories are private or long buried? Some of th
 are quite interesting, but I don't have the capacity to publish them all. So you may
 wake up one day and find something new here. Yes, it is from me. It was simply never
 planned, announced or officially sponsored, for varying (yet valid) reasons.
+
+## Credits
+
+You fixed a typo? Added an icon? Changed a colour from blue to slightly bluer, and now
+believe you deserve a credit? Thank you, sincerely. The typo is gone, and it will be
+remembered by the commit history, which never forgets anyone.
+
+Credits are for work that shaped a project: a substantial piece of code, a design it is
+built on, a serious security finding. If that is you and your name is missing, I want to
+fix it. Contact me through the official channels, or open an issue in the repository
+concerned, and tell me where the credit belongs and for what. I will look into it, and
+if it is deserved, I will gladly add it. The decision is mine, and the colour blue does
+not get a vote.

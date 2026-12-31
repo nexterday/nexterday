@@ -15,8 +15,9 @@ DACH region.
 ## What interests me
 
 What interests me most is reliability, security, performance and complex data
-platforms, although I ended up doing more engineering than anything else. Fun fact:
-the subjects I know best are not the ones I spend my working day on.
+platforms, although I ended up doing more engineering than anything else.
+
+**Fun fact:** the subjects I know best are not the ones I spend my working day on.
 
 Simple ideas rarely keep me awake at night; hard ones do. If you ever come across a
 very advanced and complex idea that would serve the community, you know the official

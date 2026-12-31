@@ -1,6 +1,8 @@
 # Hi, I'm Nexterday
 
-I build open source software, mostly for Moodle, as my full-time job at **ETH Zurich**.
+I work on the architecture and engineering of open source software, mostly for
+Moodle, as my full-time job at **ETH Zurich**: secure digital exams, event streaming,
+system integration, and platforms that have to hold up under full load.
 My username is all you need to know about me; the work matters more than the name
 behind it.
 

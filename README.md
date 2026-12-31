@@ -34,6 +34,10 @@ so please use the formal route:
   projects published there
 - [Moodle an Hochschulen](https://moodle-an-hochschulen.de), the association of
   universities using Moodle, of which ETH Zurich is a member
+- [Eduhub](https://www.switch.ch/en/eduhub-community), the Swiss e-learning community
+  run by Switch, and its Moodle group
+  [SAMoo](https://www.switch.ch/en/special-interest-groups), in which ETH Zurich
+  takes part
 
 Side projects follow my own time and needs, so I don't take requests for them
 either. Where a repository offers a feature request form, you are free to use it to

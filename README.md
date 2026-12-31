@@ -76,3 +76,10 @@ This is a personal account. Nothing here is an official product or statement of
 **ETH Zurich**, and **ETH Zurich** accepts no responsibility or liability for it. The
 software is provided as is, without warranty, under the licence in each repository.
 Please test it on your own site before you rely on it.
+
+## One more fun fact
+
+Did you know that many of my repositories are private or long buried? Some of them
+are quite interesting, but I don't have the capacity to publish them all. So you may
+wake up one day and find something new here. Yes, it is from me. It was simply never
+planned, announced or officially sponsored, for varying (yet valid) reasons.

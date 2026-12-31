@@ -12,7 +12,7 @@ own initiative and without any commercial interest, and are not directly sponsor
 **ETH Zurich**. They reflect needs shared by communities in Switzerland and the wider
 DACH region.
 
-## What interests me
+## Not quite my 9-to-5
 
 What interests me most is reliability, security, performance and complex data
 platforms, although I ended up doing more engineering than anything else.

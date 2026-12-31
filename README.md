@@ -94,8 +94,9 @@ and can show me the problem, you have my full attention.
 built on, a serious security finding. If that is you and your name is missing, I want to
 fix it. Contact me through the official channels, or open an issue in the repository
 concerned, and tell me where the credit belongs and for what. I will look into it, and
-if it is deserved, I will gladly add it. The decision is mine, and the colour blue does
-not get a vote.
+if it is deserved, I will gladly see that it is added. The decision is not always mine
+alone: depending on the project, others may need to agree first. The colour blue,
+however, does not get a vote.
 
 ## One more fun fact
 

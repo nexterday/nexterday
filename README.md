@@ -12,7 +12,14 @@ own initiative and without any commercial interest, and are not directly sponsor
 **ETH Zurich**. They reflect needs shared by communities in Switzerland and the wider
 DACH region.
 
-## Not quite my 9-to-5
+<table>
+<tr>
+<td width="24%" valign="top">
+
+**Not quite my 9-to-5**
+
+</td>
+<td valign="top">
 
 What interests me most is reliability, security, performance and complex data
 platforms, although I ended up doing more engineering than anything else.
@@ -23,7 +30,15 @@ Simple ideas rarely keep me awake at night; hard ones do. If you ever come acros
 very advanced and complex idea that would serve the community, you know the official
 route: it is described under "Ideas and feature requests" below.
 
-## If something here helped you
+</td>
+</tr>
+<tr>
+<td width="24%" valign="top">
+
+**If something here helped you**
+
+</td>
+<td valign="top">
 
 There is no need to credit me personally. The credit I would like to pass on goes to
 **ETH Zurich**. Much of the thinking behind my work started there: in conversations with
@@ -38,7 +53,15 @@ your institution, a kind word about **ETH Zurich** is the best thanks.
 The mistakes are my own. Some repositories are forks, and credit for those belongs to
 their original authors.
 
-## Ideas and feature requests
+</td>
+</tr>
+<tr>
+<td width="24%" valign="top">
+
+**Ideas and feature requests**
+
+</td>
+<td valign="top">
 
 For work connected to my job, I can't accept feature requests or ideas sent to me
 directly. They are discussed and prioritised with the responsible service owners,
@@ -60,7 +83,15 @@ that the idea will be built.
 
 Bug reports and corrections are welcome as issues in the repository concerned.
 
-## If you need a hand
+</td>
+</tr>
+<tr>
+<td width="24%" valign="top">
+
+**If you need a hand**
+
+</td>
+<td valign="top">
 
 I am glad to help where I can, and **ETH Zurich** generally welcomes it when we support
 other institutions and communities. A short question in the issues of a repository is
@@ -72,7 +103,15 @@ first, or say no.
 **I do not accept money, gifts or any other personal benefit, neither for my help nor
 for the projects here. A thank you is more than enough.**
 
-## Responsibility and conduct
+</td>
+</tr>
+<tr>
+<td width="24%" valign="top">
+
+**Responsibility and conduct**
+
+</td>
+<td valign="top">
 
 This is a personal account, and the views here are my own. Nothing here is an official
 product or statement of **ETH Zurich**, or approved by it unless a repository says so.
@@ -85,7 +124,15 @@ The software is provided as is, without warranty and, as far as the law allows, 
 liability, under the licence in each repository. Please test it on your own site before
 you rely on it.
 
-## Credits
+</td>
+</tr>
+<tr>
+<td width="24%" valign="top">
+
+**Credits**
+
+</td>
+<td valign="top">
 
 You fixed a typo? Added an icon? Changed a colour from blue to slightly bluer, and now
 believe you deserve a credit? Thank you, sincerely. The typo is gone, and it will be
@@ -105,9 +152,21 @@ if it is deserved, I will gladly see that it is added. The decision is not alway
 alone: depending on the project, others may need to agree first. The colour blue,
 however, does not get a vote.
 
-## One more fun fact
+</td>
+</tr>
+<tr>
+<td width="24%" valign="top">
+
+**One more fun fact**
+
+</td>
+<td valign="top">
 
 Did you know that many of my repositories are private or long buried? Some of them
 are quite interesting, but I don't have the capacity to publish them all. So you may
 wake up one day and find something new here. Yes, it is from me: a side project that
 finally got the time it needed.
+
+</td>
+</tr>
+</table>

@@ -8,9 +8,9 @@ Moodle, as my full-time job at **ETH Zurich**: secure digital exams, event strea
 system integration, and platforms that have to hold up under full load.
 
 Some of the projects here are part of my job. The others are side projects, made on my
-own initiative and without any commercial interest, and are not directly sponsored by
-**ETH Zurich**. They reflect needs shared by communities in Switzerland and the wider
-DACH region.
+own initiative and in my free personal time, without any commercial interest, and are
+not directly sponsored by **ETH Zurich**. They reflect needs shared by communities in
+Switzerland and the wider DACH region.
 
 <table>
 <tr>
@@ -115,6 +115,10 @@ for the projects here. A thank you is more than enough.**
 
 This is a personal account, and the views here are my own. Nothing here is an official
 product or statement of **ETH Zurich**, or approved by it unless a repository says so.
+
+**ETH Zurich** is in favour of open source contributions, but that does not make it
+responsible for mine. It holds no legal responsibility for what I publish under this
+account: no warranty, no liability and no obligation to provide support.
 
 I take the code of conduct and internal rules of **ETH Zurich** seriously, for my side
 projects as well. Confidential information and internal data do not belong here. If you

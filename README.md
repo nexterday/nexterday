@@ -25,9 +25,9 @@ There is no need to credit me personally. The credit I would like to pass on goe
 **ETH Zurich**. Much of the thinking behind my work started there. I write the code, but
 I rarely come up with the good ideas alone.
 
-**ETH Zurich** also supports open source and encourages its people to share what they
-learn. I am proud and grateful to work there. If a project solved a real problem at
-your institution, a kind word about **ETH Zurich** is the best thanks.
+**ETH Zurich** also supports open source. If a project solved a real problem at your
+institution, that was largely made possible by the open source policies of
+**ETH Zurich**.
 
 The mistakes are my own. Some repositories are forks, and credit for those belongs to
 their original authors.

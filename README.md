@@ -9,8 +9,8 @@ system integration, and platforms that have to hold up under full load.
 
 Some of the projects here are part of my job. The others are side projects, made on my
 own initiative and without any commercial interest, and are not directly sponsored by
-**ETH Zurich**. They come from the same place: everyday problems we run into at work,
-and needs shared by communities in Switzerland and the wider DACH region.
+**ETH Zurich**. They reflect needs shared by communities in Switzerland and the wider
+DACH region.
 
 ## What interests me
 
@@ -71,12 +71,18 @@ first, or say no.
 **I do not accept money, gifts or any other personal benefit, neither for my help nor
 for the projects here. A thank you is more than enough.**
 
-## Responsibility
+## Responsibility and conduct
 
-This is a personal account. Nothing here is an official product or statement of
-**ETH Zurich**, and **ETH Zurich** accepts no responsibility or liability for it. The
-software is provided as is, without warranty, under the licence in each repository.
-Please test it on your own site before you rely on it.
+This is a personal account, and the views here are my own. Nothing here is an official
+product or statement of **ETH Zurich**, or approved by it unless a repository says so.
+
+I take the code of conduct and internal rules of **ETH Zurich** seriously, for my side
+projects as well. Confidential information and internal data do not belong here. If you
+see a problem, please tell me and I will look into it.
+
+The software is provided as is, without warranty and, as far as the law allows, without
+liability, under the licence in each repository. Please test it on your own site before
+you rely on it.
 
 ## Credits
 
@@ -102,5 +108,5 @@ however, does not get a vote.
 
 Did you know that many of my repositories are private or long buried? Some of them
 are quite interesting, but I don't have the capacity to publish them all. So you may
-wake up one day and find something new here. Yes, it is from me. It was simply never
-planned, announced or officially sponsored, for varying (yet valid) reasons.
+wake up one day and find something new here. Yes, it is from me: a side project that
+finally got the time it needed.

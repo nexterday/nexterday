@@ -7,8 +7,8 @@ I work on the architecture and engineering of open source software, mostly for
 Moodle, as my full-time job at **ETH Zurich**: secure digital exams, event streaming,
 system integration, and platforms that have to hold up under full load.
 
-Some of my work is part of that job. The side projects here are made on my own
-initiative, without any commercial interest, and are not directly sponsored by
+Some of the projects here are part of my job. The others are side projects, made on my
+own initiative and without any commercial interest, and are not directly sponsored by
 **ETH Zurich**. They come from the same place: everyday problems we run into at work,
 and needs shared by communities in Switzerland and the wider DACH region.
 

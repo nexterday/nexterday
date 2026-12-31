@@ -46,6 +46,18 @@ that the idea will be built.
 
 Bug reports and corrections are welcome as issues in the repository concerned.
 
+## If you need a hand
+
+I am glad to help where I can, and ETH Zurich generally welcomes it when we support
+other institutions and communities. A short question in the issues of a repository is
+usually no problem. Anything beyond that, such as hands-on work, consulting or access
+to your systems, may need explicit permission from ETH Zurich first, in line with its
+code of conduct and internal rules. Please don't take it personally if I have to ask
+first, or say no.
+
+I do not accept money, gifts or any other personal benefit, neither for my help nor
+for the projects here. A thank you is more than enough.
+
 ## Responsibility
 
 This is a personal account. Nothing here is an official product or statement of
